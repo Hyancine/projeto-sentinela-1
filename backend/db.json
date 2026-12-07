@@ -1,0 +1,144 @@
+{
+  "usuarios": [
+    {
+      "usuario": "triagem",
+      "tipo": "triagem",
+      "senhaSalt": "6acb0fa24c215b38e66d9931573aff29",
+      "senhaHash": "7439ee0da181a624dc2e076800052c21af60295e45a8e52e8837dfa72345bf68e06d80976c70b6c64916dda50977aee520fd65c546b44ef2aaec2076ed73d375"
+    },
+    {
+      "usuario": "medico",
+      "tipo": "medico",
+      "senhaSalt": "fc7e569e56cfaf10361dfdf3a8b6426b",
+      "senhaHash": "4f87cf4bcf1441abc32b15cf31afd4eb92e22cb8501186cf9632290e9bd0fef4e061e106dd8e62e4e16d2802577f44e6f0450b97c9a304620ad16d458e10c4f4"
+    },
+    {
+      "usuario": "atendimento",
+      "tipo": "atendimento",
+      "senhaSalt": "45aea00b2f4e7c6f0f1bbb1beeb47570",
+      "senhaHash": "0e1b5feb14517960560454b736fc27a25055a0307851ef28fac6f14e6fa041eeab3bdf7ddb7f8ddbbea307d4f06f5faed7d30f8bfa1c099f0565721e25c234d3"
+    },
+    {
+      "usuario": "admin",
+      "tipo": "admin",
+      "senhaSalt": "9f0bfdb89d53d2997957180ba984e7d4",
+      "senhaHash": "04730dd1609eb2bc7615614657f29f4c30583f75af496eb31199f72d50af5fafc31c74ff9cda08e41e9901cff1facdf8ebfd0c056df0048ac766dcd420d20147"
+    },
+    {
+      "usuario": "almoxarifado",
+      "tipo": "almoxarifado",
+      "senhaSalt": "5e15f897aa6bed75cb1152010dad49f4",
+      "senhaHash": "08dae4454f4fa877d7067693144d78dd3873ee9b2290c071fd854ece3a58d64348d94cb711909cb10179ceb7973240a1d7d243b32f0e8ebdd230925c94ab1cf8"
+    }
+  ],
+  "pacientes": [
+    {
+      "id": 1795707372656,
+      "nome": "Maria da Silva",
+      "cpf": "12345678901",
+      "tipo": "Convenio",
+      "setor": "mastologia",
+      "ala": "Ala Mama",
+      "status": "aguardando_chamada",
+      "statusEm": "2026-11-26T15:36:12.656Z",
+      "createdAt": "2026-11-26T15:36:12.656Z",
+      "atendimentoId": 1795707372656
+    }
+  ],
+  "triagens": [
+    {
+      "id": 1795707372786,
+      "pacienteId": 1795707372656,
+      "nome": "Maria da Silva",
+      "sintoma": "nodulo_mama",
+      "setor": "mastologia",
+      "ala": "Ala Mama",
+      "temperatura": 36.5,
+      "alergia": "",
+      "observacao": "",
+      "risco": "amarelo",
+      "status": "aguardando_chamada",
+      "createdAt": "2026-11-26T15:36:12.786Z"
+    }
+  ],
+  "consultas": [],
+  "atendimentos": [
+    {
+      "id": 1795707372656,
+      "pacienteId": 1795707372656,
+      "nome": "Maria da Silva",
+      "cpf": "12345678901",
+      "tipo": "Convenio",
+      "entradaEm": "2026-11-26T15:36:12.656Z",
+      "registradoPor": "atendimento"
+    }
+  ],
+  "chamadasTv": [],
+  "estoque": [
+    {
+      "id": 1795707000001,
+      "nome": "Tamoxifeno 20mg",
+      "quantidade": 60,
+      "unidade": "comprimidos",
+      "categoria": "Hormonioterapia",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    },
+    {
+      "id": 1795707000002,
+      "nome": "Anastrozol 1mg",
+      "quantidade": 40,
+      "unidade": "comprimidos",
+      "categoria": "Hormonioterapia",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    },
+    {
+      "id": 1795707000003,
+      "nome": "Letrozol 2,5mg",
+      "quantidade": 30,
+      "unidade": "comprimidos",
+      "categoria": "Hormonioterapia",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    },
+    {
+      "id": 1795707000004,
+      "nome": "Trastuzumabe 440mg",
+      "quantidade": 8,
+      "unidade": "frascos",
+      "categoria": "Terapia alvo",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    },
+    {
+      "id": 1795707000005,
+      "nome": "Ondansetrona 4mg",
+      "quantidade": 50,
+      "unidade": "comprimidos",
+      "categoria": "Antiemético",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    },
+    {
+      "id": 1795707000006,
+      "nome": "Dexametasona 4mg",
+      "quantidade": 25,
+      "unidade": "ampolas",
+      "categoria": "Corticoide",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    },
+    {
+      "id": 1795707000007,
+      "nome": "Dipirona 500mg",
+      "quantidade": 80,
+      "unidade": "comprimidos",
+      "categoria": "Analgésico",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    },
+    {
+      "id": 1795707000008,
+      "nome": "Paracetamol 750mg",
+      "quantidade": 6,
+      "unidade": "comprimidos",
+      "categoria": "Analgésico",
+      "createdAt": "2026-11-26T15:34:39.793Z"
+    }
+  ],
+  "historicoEntradas": []
+}
